@@ -1,0 +1,11 @@
+{
+  "name": "vocabai-grade5",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/check.mjs",
+    "test": "node --test scripts/test.mjs && node scripts/frontend-test.mjs",
+    "dev": "python3 -m http.server 8000 --directory public"
+  }
+}
